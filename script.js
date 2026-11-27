@@ -2,6 +2,10 @@ let thoughts = document.getElementsByClassName("thoughts");
 let newX;
 let newY;
 let rect;
+let thoughtSec = document.getElementById("thoughtSection");
+let fadeB = document.getElementById("fadeBlack");
+let final = document.getElementById("finalThought");
+
 
 function thoughtBubbles () {
 
@@ -39,4 +43,26 @@ document.addEventListener("mousemove", function(event) {
     }
 
 });
+
+fadeB.addEventListener("click", function () {
+
+    fadeB.style.animation = "fading 10s ease"
+
+    setTimeout(function() {
+        fadeB.style.opacity = "1";
+
+    }, 10000);
+
+    setTimeout(function() {
+        final.style.opacity = "1";
+    }, 15000);
+
+    setTimeout(function() {
+        window.location.href = "index2.html";
+    }, 20000);
+
+
+});
+
+
 

@@ -1,17 +1,38 @@
 
+#fadeBlack{
+    position: fixed;
+    background-color: black;
+    height: 100vh;
+    width: 100%;
+    opacity: 0;
+}
+
+#fadeBlack2{
+    position: fixed;
+    background-color: black;
+    height: 100vh;
+    width: 100%;
+    opacity: 1;
+    transition: 5s ease;
+}
 
 #thoughtSection {
     position: relative;
     overflow: hidden;
     height: 100vh;
     width: 100%;
-    background: linear-gradient(
-        155deg,
-        #f6c9de,
-        #c3b7f9,
-        #b4def5
-    );
+    background: linear-gradient(115deg,#f6c9de,#c3b7f9,#b4def5);
+    animation: changeGradient 10s ease infinite;
+    background-size: 200% 200%;
 }
+
+#wakeUp {
+    position: relative;
+    overflow: hidden;
+    height: 100vh;
+    width: 100%;
+}
+
 .thoughts {
     position: absolute;
     animation: thoughtScatter 3s infinite;
@@ -36,9 +57,59 @@
     }
 }
 
+@keyframes fading {
+    0% {
+        opacity: 0;
+    }
+
+    25% {
+        opacity: 0.25
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    75%{
+        opacity: 0.75;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
 @font-face {
     font-family: 'Sleepy';
     src: url('fonts/Merienda-Regular.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
+}
+
+@keyframes changeGradient {
+    0% {
+        background-position: 0% 40%;
+        backdrop-filter: blur(6px);
+    }
+
+    50% {
+        background-position: 80% 60%;
+        backdrop-filter: blur(10px);
+    }
+
+    100% {
+        background-position: 20% 50%;
+        backdrop-filter: blur(4px);
+    }
+}
+
+#finalThought {
+    opacity: 0;
+    font-family: Sleepy;
+    color: rgb(255, 254, 254);
+    position: relative;
+    display: flex;
+    left: 50%;
+    top: 50%;
+    font-size: 30px;
 }
