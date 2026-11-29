@@ -276,4 +276,91 @@
     border-radius: 10px;
 }
 
+#coffeeShop {
+    height: 100vh;
+    background-image: url("images/coffeeshop.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 10% 30%;
+    
+
+}
+
+#counter {
+    position: absolute;
+    top: 0%;
+    height: auto;
+    z-index: 100;
+    
+}
+
+#cashier {
+    position: fixed;
+    left: 32%;
+    top: 0%;
+    height: 100%;
+    width: 30%;
+}
+
+#cash {
+    position: relative;
+    display: block;
+    left: -50%;
+    top: 20%;
+    height: 150%;
+    z-index: 100;
+}
+
+#register {
+    position: absolute;
+    left: 15%;
+    top: 20%;
+    height: 150%;
+}
+
+#icons {
+    position: absolute;
+    display: flex;
+    gap: 2%;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    z-index: 101;
+    left: -2%;
+    top: 20%;
+}
+
+.icon {
+    height: 6%;
+    z-index: 101;
+    border-radius: 10px;
+    border: 8px solid beige;
+    opacity: 0;
+    object-fit: contain;
+}
+
+.icon:hover {
+    border: 8px solid pink;
+}
+
+#textBubble {
+    height: 50%;
+    position: fixed;
+    display: flex;
+    left: 3%;
+    top: 20%;
+    rotate: 180deg;
+    opacity: 0;
+}
+
+#customerWant {
+    height: 20%;
+    position: fixed;
+    display: flex;
+    left: 10%;
+    top: 40%;
+    opacity: 0;
+}
+
 
