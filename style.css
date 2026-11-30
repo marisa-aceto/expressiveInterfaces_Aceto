@@ -303,9 +303,9 @@
 }
 
 #cash {
-    position: relative;
-    display: block;
-    left: -50%;
+    position: fixed;
+    display: flex;
+    left: 18%;
     top: 20%;
     height: 150%;
     z-index: 100;
@@ -315,13 +315,13 @@
     position: absolute;
     left: 15%;
     top: 20%;
-    height: 150%;
+    height: 160%;
 }
 
 #icons {
-    position: absolute;
+    position: fixed;
     display: flex;
-    gap: 2%;
+    gap: 1%;
     justify-content: center;
     align-items: center;
     height: 100%;
@@ -334,7 +334,7 @@
 .icon {
     height: 6%;
     z-index: 101;
-    border-radius: 10px;
+    border-radius: 8px;
     border: 8px solid beige;
     opacity: 0;
     object-fit: contain;
@@ -361,6 +361,19 @@
     left: 10%;
     top: 40%;
     opacity: 0;
+}
+
+#laptop {
+    display: flex;
+    position: fixed;
+    left: 50%;
+    height: 100%;
+}
+
+#computer {
+    height: 100vh;
+    background-color: rgb(214, 179, 194);
+
 }
 
 

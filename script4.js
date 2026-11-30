@@ -54,7 +54,7 @@ icon1.addEventListener("click", function () {
     }, 1000);
 
     setTimeout(function() {
-        window.location.href = "index.html";
+        window.location.href = "index5.html";
     }, 5000);
 }
 
@@ -64,7 +64,7 @@ if (points == -5) {
     }, 1000);
 
     setTimeout(function() {
-        window.location.href = "index.html";
+        window.location.href = "index6.html";
     }, 5000);
 }
 });
@@ -89,7 +89,7 @@ icon2.addEventListener("click", function () {
     }, 1000);
 
     setTimeout(function() {
-        window.location.href = "index.html";
+        window.location.href = "index5.html";
     }, 5000);
 }
 
@@ -99,7 +99,7 @@ if (points == -5) {
     }, 1000);
 
     setTimeout(function() {
-        window.location.href = "index.html";
+        window.location.href = "index6.html";
     }, 5000);
 }
 });
@@ -124,7 +124,7 @@ icon3.addEventListener("click", function () {
     }, 1000);
 
     setTimeout(function() {
-        window.location.href = "index.html";
+        window.location.href = "index5.html";
     }, 5000);
 }
 
@@ -134,7 +134,7 @@ if (points == -5) {
     }, 1000);
 
     setTimeout(function() {
-        window.location.href = "index.html";
+        window.location.href = "index6.html";
     }, 5000);
 }
 });
@@ -159,7 +159,7 @@ icon4.addEventListener("click", function () {
     }, 1000);
 
     setTimeout(function() {
-        window.location.href = "index.html";
+        window.location.href = "index5.html";
     }, 5000);
 }
 
@@ -169,7 +169,7 @@ if (points == -5) {
     }, 1000);
 
     setTimeout(function() {
-        window.location.href = "index.html";
+        window.location.href = "index6.html";
     }, 5000);
 }
 });
