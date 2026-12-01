@@ -369,6 +369,8 @@
     left: 18%;
     height: 130%;
     top: 0%;
+    opacity: 0;
+    transition: 2s ease;
 }
 
 #desk {
@@ -376,6 +378,8 @@
     position: fixed;
     left: -10%;
     height: 190%;
+    transition: 2s ease;
+    opacity: 0;
 }
 
 #computer {
@@ -389,6 +393,8 @@
     height: 42%;
     top: 25%;
     left: 28%;
+    opacity: 0;
+    transition: 2s ease;
 }
 
 #checkout {
@@ -403,6 +409,7 @@
     font-size: 6px;
     align-items: center;
     justify-content: center;
+    opacity: 0;
 }
 
 #checkout:hover {
