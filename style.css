@@ -366,14 +366,63 @@
 #laptop {
     display: flex;
     position: fixed;
-    left: 50%;
-    height: 100%;
+    left: 18%;
+    height: 130%;
+    top: 0%;
+}
+
+#desk {
+    display: flex;
+    position: fixed;
+    left: -10%;
+    height: 190%;
 }
 
 #computer {
     height: 100vh;
-    background-color: rgb(214, 179, 194);
+    background-color: rgb(155, 150, 131);
+}
 
+#shopping {
+    display: flex;
+    position: fixed;
+    height: 42%;
+    top: 25%;
+    left: 28%;
+}
+
+#checkout {
+    display: flex;
+    position: fixed;
+    height: 3%;
+    width: 12%;
+    top: 64%;
+    left: 53%; 
+    background-color: black;
+    color: whitesmoke;
+    font-size: 6px;
+    align-items: center;
+    justify-content: center;
+}
+
+#checkout:hover {
+    background-color: rgb(57, 57, 57);
+}
+
+#complete {
+    display: flex;
+    position: fixed;
+    height: 5%;
+    width: 25%;
+    top: 67%;
+    left: 36%; 
+    background-color: rgb(207, 5, 5);
+    color: whitesmoke;
+    font-size: 10px;
+    align-items: center;
+    justify-content: center;
+    transition: 3s ease;
+    opacity: 0;
 }
 
 
