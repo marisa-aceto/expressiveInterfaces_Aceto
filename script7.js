@@ -24,8 +24,8 @@ pic1.addEventListener("mouseleave", function() {
 });
 
 pic1.addEventListener("click", function() {
-    localStorage.setItem("partying", true);
-    localStorage.setItem("studying", false);
+    localStorage.setItem("partying", "true");
+    localStorage.setItem("studying", "false");
     window.location.href = "index8.html";
 });
 
@@ -40,7 +40,7 @@ pic2.addEventListener("mouseleave", function() {
 });
 
 pic2.addEventListener("click", function() {
-    localStorage.setItem("studying", true);
-    localStorage.setItem("partying", false);
+    localStorage.setItem("studying", "true");
+    localStorage.setItem("partying", "false");
     window.location.href = "index8.html";
 });

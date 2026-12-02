@@ -59,7 +59,7 @@ icon1.addEventListener("click", function () {
     }, 1000);
 
     setTimeout(function() {
-        localStorage.setItem("hired", true);
+        localStorage.setItem("hired", "true");
         window.location.href = "index5.html";
     }, 5000);
 }
@@ -70,7 +70,7 @@ if (points == -5) {
     }, 1000);
 
     setTimeout(function() {
-        localStorage.setItem("hired", false);
+        localStorage.setItem("hired", "false");
         window.location.href = "index6.html";
     }, 5000);
 }
@@ -96,7 +96,7 @@ icon2.addEventListener("click", function () {
     }, 1000);
 
     setTimeout(function() {
-        localStorage.setItem("hired", true);
+        localStorage.setItem("hired", "true");
         window.location.href = "index5.html";
     }, 5000);
 }
@@ -107,7 +107,7 @@ if (points == -5) {
     }, 1000);
 
     setTimeout(function() {
-        localStorage.setItem("hired", false);
+        localStorage.setItem("hired", "false");
         window.location.href = "index6.html";
     }, 5000);
 }
@@ -133,7 +133,7 @@ icon3.addEventListener("click", function () {
     }, 1000);
 
     setTimeout(function() {
-        localStorage.setItem("hired", true);
+        localStorage.setItem("hired", "true");
         window.location.href = "index5.html";
     }, 5000);
 }
@@ -144,7 +144,7 @@ if (points == -5) {
     }, 1000);
 
     setTimeout(function() {
-        localStorage.setItem("hired", false);
+        localStorage.setItem("hired", "false");
         window.location.href = "index6.html";
     }, 5000);
 }
@@ -170,7 +170,7 @@ icon4.addEventListener("click", function () {
     }, 1000);
 
     setTimeout(function() {
-        localStorage.setItem("hired", true);
+        localStorage.setItem("hired", "true");
         window.location.href = "index5.html";
     }, 5000);
 }
@@ -181,7 +181,7 @@ if (points == -5) {
     }, 1000);
 
     setTimeout(function() {
-        localStorage.setItem("hired", false);
+        localStorage.setItem("hired", "false");
         window.location.href = "index6.html";
     }, 5000);
 }

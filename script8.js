@@ -22,28 +22,28 @@ function Faded() {
 
 Faded();
 
-if (hired && partying) {
+if (hired == "true" && partying == "true") {
     stat1.textContent = "Goodnight " + named;
     stat2.textContent = "Today you got a job and a purse!";
     stat3.textContent = "You did not study, you partied.";
     stat4.textContent = "You had fun, but you're behind in class!";
 }
 
-else if (hired && studying) {
+else if (hired == "true" && studying == "true") {
     stat1.textContent = "Goodnight " + named;
     stat2.textContent = "Today you got a job and a purse!";
     stat3.textContent = "You did study!";
     stat4.textContent = "You have good grades and money!";
 }
 
-else if (!hired && studying) {
+else if (hired == "false" && studying == "true") {
     stat1.textContent = "Goodnight " + named;
     stat2.textContent = "Today you still didn't get a job...";
     stat3.textContent = "You did study though!";
     stat4.textContent = "Hopefully your studying will payoff in the future!";
 }
 
-else {
+else if (hired == "false" && partying == "true") {
     stat1.textContent = "Goodnight " + named;
     stat2.textContent = "Today you still didn't get a job...";
     stat3.textContent = "You didn't even study...";
