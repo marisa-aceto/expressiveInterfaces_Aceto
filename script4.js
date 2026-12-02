@@ -6,6 +6,8 @@ let icon3 = document.getElementById("icon3");
 let icon4 = document.getElementById("icon4");
 let bubble = document.getElementById("textBubble");
 let icon5 = document.getElementById("customerWant");
+let cash = document.getElementById("cash");
+let counter = document.getElementById("counter");
 let points = 0;
 let named = localStorage.getItem("named");
 
@@ -19,6 +21,8 @@ function Faded() {
 
     setTimeout(function() {
         fadeB.style.height = "0";
+        cash.style.opacity = "1";
+        counter.style.opacity = "1";
         for (icon of icons){
             icon.style.opacity = "1";
             icon.style.zIndex = "103";
