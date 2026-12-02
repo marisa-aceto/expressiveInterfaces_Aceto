@@ -64,6 +64,7 @@
     font-family: Sleepy;
     color: rgb(142, 142, 142);
     z-index: 3;
+    pointer-events: none;
 }
 
 #button1 {
@@ -540,6 +541,15 @@
 
 #stat4 {
     font-family: Sleepy;
+}
+
+#backButton {
+    font-family: Sleepy;
+    background-color: #e2bcd4;
+}
+
+#backButton:hover {
+    background-color: #e48cc4;
 }
 
 
