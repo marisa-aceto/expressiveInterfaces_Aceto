@@ -5,6 +5,8 @@ let rect;
 let thoughtSec = document.getElementById("thoughtSection");
 let fadeB = document.getElementById("fadeBlack");
 let final = document.getElementById("finalThought");
+let naming = document.getElementsByClassName("nameC");
+let called = false;
 
 
 function thoughtBubbles () {
@@ -46,6 +48,8 @@ document.addEventListener("mousemove", function(event) {
 
 fadeB.addEventListener("click", function () {
 
+    if (called) {
+
     fadeB.style.animation = "fading 10s ease"
 
     setTimeout(function() {
@@ -61,8 +65,21 @@ fadeB.addEventListener("click", function () {
         window.location.href = "index2.html";
     }, 20000);
 
+    }
 
 });
 
+function Named() {
+    let name = document.getElementById("named").value;
 
+    localStorage.setItem("named", name);
+
+    for (let n of naming) {
+        n.style.opacity = "0";
+    }
+
+    called = true;
+
+
+}
 

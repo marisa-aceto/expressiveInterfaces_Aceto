@@ -3,6 +3,8 @@ let phone = document.getElementById("phone3");
 let insta = document.getElementById("instaOutline");
 let feed = document.getElementById("scrolling");
 let pictures = document.getElementsByClassName("instaPics");
+let named = localStorage.getItem("named");
+let username = document.getElementById("username");
 
 
 function Faded() {
@@ -29,6 +31,8 @@ function Faded() {
     }, 6000);
     setTimeout(function() {
         insta.style.opacity = "1";
+        username.style.opacity = "1";
+        username.textContent = "@" + named + "lovesInsta";
         feed.style.opacity = "1";
         phone.style.opacity = "0";
 

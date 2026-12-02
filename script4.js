@@ -7,6 +7,7 @@ let icon4 = document.getElementById("icon4");
 let bubble = document.getElementById("textBubble");
 let icon5 = document.getElementById("customerWant");
 let points = 0;
+let named = localStorage.getItem("named");
 
 
 let drinks = ["images/latte-art.png", "images/matcha-latte.png", "images/iced-coffee.png", "images/coffee.png" ];
@@ -50,20 +51,22 @@ icon1.addEventListener("click", function () {
 
     if (points == 5) {
     setTimeout(function() {
-        alert("expert barista, you're hired!")
+        alert("expert barista " + named + ", you're hired!")
     }, 1000);
 
     setTimeout(function() {
+        localStorage.setItem("hired", true);
         window.location.href = "index5.html";
     }, 5000);
 }
 
 if (points == -5) {
     setTimeout(function() {
-        alert("terrible barista, you're not hired...")
+        alert("terrible barista " + named + ", you're not hired...")
     }, 1000);
 
     setTimeout(function() {
+        localStorage.setItem("hired", false);
         window.location.href = "index6.html";
     }, 5000);
 }
@@ -85,20 +88,22 @@ icon2.addEventListener("click", function () {
 
     if (points == 5) {
     setTimeout(function() {
-        alert("expert barista, you're hired!")
+        alert("expert barista " + named + ", you're hired!")
     }, 1000);
 
     setTimeout(function() {
+        localStorage.setItem("hired", true);
         window.location.href = "index5.html";
     }, 5000);
 }
 
 if (points == -5) {
     setTimeout(function() {
-        alert("terrible barista, you're not hired...")
+        alert("terrible barista " + named + ", you're not hired...")
     }, 1000);
 
     setTimeout(function() {
+        localStorage.setItem("hired", false);
         window.location.href = "index6.html";
     }, 5000);
 }
@@ -120,20 +125,22 @@ icon3.addEventListener("click", function () {
 
     if (points == 5) {
     setTimeout(function() {
-        alert("expert barista, you're hired!")
+        alert("expert barista " + named + ", you're hired!")
     }, 1000);
 
     setTimeout(function() {
+        localStorage.setItem("hired", true);
         window.location.href = "index5.html";
     }, 5000);
 }
 
 if (points == -5) {
     setTimeout(function() {
-        alert("terrible barista, you're not hired...")
+        alert("terrible barista " + named + ", you're not hired...")
     }, 1000);
 
     setTimeout(function() {
+        localStorage.setItem("hired", false);
         window.location.href = "index6.html";
     }, 5000);
 }
@@ -155,20 +162,22 @@ icon4.addEventListener("click", function () {
 
     if (points == 5) {
     setTimeout(function() {
-        alert("expert barista, you're hired!")
+        alert("expert barista " + named + ", you're hired!")
     }, 1000);
 
     setTimeout(function() {
+        localStorage.setItem("hired", true);
         window.location.href = "index5.html";
     }, 5000);
 }
 
 if (points == -5) {
     setTimeout(function() {
-        alert("terrible barista, you're not hired...")
+        alert("terrible barista " + named + ", you're not hired...")
     }, 1000);
 
     setTimeout(function() {
+        localStorage.setItem("hired", false);
         window.location.href = "index6.html";
     }, 5000);
 }

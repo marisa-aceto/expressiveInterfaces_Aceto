@@ -5,6 +5,7 @@ let phone2h = document.getElementById("phone2h");
 let phone2i = document.getElementById("phone2i");
 let wakeUp = document.getElementById("wakeUp");
 let alarm = document.getElementById("alarm");
+let named = localStorage.getItem("named");
 
 function Faded() {
     setTimeout(function() {
@@ -38,6 +39,7 @@ phone.addEventListener("click", function () {
     alarm.muted = true;
     phone.style.opacity = "0";
     phone2h.style.opacity = "1";
+    phone2h.textContent = "Reminder " + named + ": Go to class!"
     phone2i.style.opacity = "1";
 
     setTimeout(function() {
